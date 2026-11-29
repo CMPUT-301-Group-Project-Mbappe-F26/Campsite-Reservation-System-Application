@@ -129,9 +129,8 @@ Pinedraw uses a lottery system instead of allowing users to book popular campsit
 
 ### Testing
 All tests are present in directories:
-app/src/androidTest/java/com/example/campsitereservationapp
- and
- app/src/test/java/com/example/campsitereservationapp
+There are both Android and Unit tests in these respective folders.
+app/src/androidTest/java/com/example/campsitereservationapp and app/src/test/java/com/example/campsitereservationapp
 - To run tests, right-click the relevant test class in Android Studio and select Run.
 
 ### Project Documentation
