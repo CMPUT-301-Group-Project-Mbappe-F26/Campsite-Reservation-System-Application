@@ -3,11 +3,11 @@
 
 This is a CMPUT 301 group project at the University of Alberta.
 
-Welcome to Pinedraw, our Android application that allows users to discover campsites and participate in a lottery-based reservation system. Instead of relying on the traditional first-come, first-served system, where all campsites can fill up within seconds, Pinedraw gives everyone an equal chance to secure a reservation through a lottery. Users can enter lotteries for their preferred campsites, and those selected as winners can choose from the available dates and confirm their bookings.
+Welcome to Pinedraw, our Android application that allows users to discover campsites and participate in a lottery-based reservation system. Instead of relying on the traditional first-come, first-served system, where popular campsites can fill up within seconds, Pinedraw gives everyone an equal chance to secure a reservation through a lottery. Users can enter lotteries for their preferred campsites, and those selected as winners can choose from the available dates and confirm their bookings.
 
 Campsite owners can register and manage their campsites, create lotteries, and manage reservations. Administrators can also manage campsites and users through the admin dashboard.
 
-The application is developed using Kotlin, Firebase Authentication, and Cloud Firestore.
+The application is developed using Kotlin, Firebase Authentication, Cloud Firestore, Google Cloud Scheduler, OpenStreetMap, Android Studio, and GitHub.
 
 ## Features
 The application currently has the following functionality:
@@ -22,7 +22,7 @@ The application currently has the following functionality:
 - Access the application's Policy & Guidelines
   
 ### Campsite Browsing
-- Browse list of published campsites
+- Browse a list of published campsites
 - Search campsites by name or location
 - Filter campsites by price, rating, amenities, and location
 - View campsite summaries, including location, maximum occupancy, and average rating.
@@ -36,7 +36,7 @@ The application currently has the following functionality:
 - Search for locations such as Jasper
 - View distances to campsites
 - Explore campsite locations using OpenStreetMap
-  The map makes it easier for users to find campsites based on where they want to camp instead of only searching through a list.
+The map makes it easier for users to find campsites based on where they want to camp instead of only searching through a list. It uses OpenStreetMap to run.
   
 ### Campsite Management
 - Register new campsites
@@ -48,6 +48,7 @@ The application currently has the following functionality:
 - Create and manage lotteries
 - View active, past and cancelled reservations
 - Generate campsite QR codes
+- Review and reject campsite reservations
   
 ### Lottery System
 - Create lotteries for registered campsites
@@ -65,7 +66,7 @@ The application currently has the following functionality:
 
 ### Reservations
 - Book campsites after winning a lottery
-- Choose check-in and check out dates from an availability calendar
+- Choose check-in and check-out dates from an availability calendar
 - Display booked dates as unavailable
 - Prevent overlapping reservations
 - Accept campsite rules before confirming a booking when required
@@ -114,10 +115,10 @@ The application currently has the following functionality:
 - View application policies through Profile Settings
 - Read campsite rules and reservation guidelines
 - Review lottery participation rules and booking deadlines
-- View information about cancellations, ratings, accounts and notifications
+- View information about cancellations, ratings, accounts, and notifications
 
 ### How the Lottery System Works
-Pinedraw uses a lottery system instead of allowing users to book popular campsites on a first-come first-served basis.
+Pinedraw uses a lottery system instead of allowing users to book popular campsites on a first-come, first-served basis.
 1) A campsite owner registers a campsite and creates a lottery
 2) The owner sets the registration period, number of winners, and booking dates
 3) Users enter the lottery while registration is open.
@@ -157,4 +158,4 @@ Pinedraw was developed for CMPUT 301 Fall 2026 at the University of Alberta. The
 ## License
 
 This project is licensed under the Apache License 2.0.
-See the [LICENSE.md](LICENSE.md) file for detail
+See the [LICENSE.md](LICENSE.md) file for details
