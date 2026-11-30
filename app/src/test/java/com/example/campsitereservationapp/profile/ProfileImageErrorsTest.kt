@@ -5,6 +5,12 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
+/*
+ * Unit tests for the messages shown when a profile photo fails to upload.
+ *
+ * Outstanding issues: none known.
+ */
+
 class ProfileImageErrorsTest {
     @Test
     fun missingStorageDuringUploadExplainsTheSetupProblem() {

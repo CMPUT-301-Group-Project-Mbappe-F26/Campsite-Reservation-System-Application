@@ -16,6 +16,8 @@ import org.junit.runner.RunWith
 /*
  * Intent tests for US 03.04.01 (admin browses campsites) and US 03.01.01 (admin removes
  * a campsite). The screens are given sample data directly, so no Firebase data is needed.
+ *
+ * Outstanding issues: none known.
  */
 @RunWith(AndroidJUnit4::class)
 class AdminCampsitesIntentTest {

@@ -8,6 +8,12 @@ import com.google.firebase.firestore.FieldValue
 import com.google.firebase.firestore.FirebaseFirestore
 import kotlinx.coroutines.tasks.await
 
+/*
+ * Validates and sends an owner's notification to the entrants in their lottery.
+ *
+ * Outstanding issues: none known.
+ */
+
 internal const val MAX_NOTIFICATION_TITLE = 80
 internal const val MAX_NOTIFICATION_MESSAGE = 300
 

@@ -21,6 +21,8 @@ import org.junit.runner.RunWith
  * Intent tests for US 01.13.01 (entrant rates a campsite) and US 01.13.02 (entrant posts a
  * review), both from a finished stay in My Reservations. Saving is replaced with stand-ins,
  * so no Firebase data is needed.
+ *
+ * Outstanding issues: none known.
  */
 @RunWith(AndroidJUnit4::class)
 class StayFeedbackIntentTest {

@@ -13,6 +13,12 @@ import com.google.firebase.storage.FirebaseStorage
 import com.google.firebase.storage.StorageException
 import kotlinx.coroutines.tasks.await
 
+/*
+ * Lets an admin remove an uploaded image from a campsite or a profile (US 03.03.01).
+ *
+ * Outstanding issues: the campsite owner or profile owner is not notified that an image was removed.
+ */
+
 /** Outcome of an admin removing an image, shown to the admin afterwards. */
 enum class ImageRemovalResult(val message: String) {
     REMOVED("Image removed."),
@@ -27,8 +33,6 @@ enum class ImageRemovalResult(val message: String) {
  * placeholder (a landscape illustration for campsites, initials for profiles). The file is then
  * deleted from Firebase Storage. Firestore and Storage rules must allow admins to do both; see
  * docs/admin-images.rules.
- *
- * Outstanding issues: the campsite owner or profile owner is not notified that an image was removed.
  */
 class AdminImageService(
     private val auth: FirebaseAuth = FirebaseAuth.getInstance(),

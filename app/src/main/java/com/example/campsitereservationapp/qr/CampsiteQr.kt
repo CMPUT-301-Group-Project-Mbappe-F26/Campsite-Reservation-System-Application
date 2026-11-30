@@ -5,6 +5,12 @@ import android.graphics.Color
 import com.google.zxing.BarcodeFormat
 import com.google.zxing.MultiFormatWriter
 
+/*
+ * Creates the QR code for a campsite and reads the campsite ID back out of a scanned code.
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Handles creating QR codes for campsites and reading campsite IDs from them.
  */

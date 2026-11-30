@@ -13,6 +13,12 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 
+/*
+ * Intent tests for choosing one of several campsites in a lottery before picking dates (US 01.04.02).
+ *
+ * Outstanding issues: none known.
+ */
+
 /** Exercises US 01.04.02 without Firebase or real reservations. */
 @RunWith(AndroidJUnit4::class)
 class MultipleCampsiteReservationIntentTest {

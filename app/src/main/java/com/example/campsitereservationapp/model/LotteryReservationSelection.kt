@@ -1,5 +1,12 @@
 package com.example.campsitereservationapp.model
 
+/*
+ * Model classes for the campsites a lottery winner can choose from, and the rules that decide which
+ * campsites and nights are still available.
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * A listed campsite and its availability snapshot, ready for the winner's selection screen.
  *
@@ -20,7 +27,12 @@ data class ReservationCampsiteChoice(
     val selectable: Boolean get() = unavailableReason == null && firstAvailableNight != null
 }
 
-/** The winning lottery and every offering, including disabled or removed campsites. */
+/**
+ * The winning lottery and every offering, including disabled or removed campsites.
+ *
+ * @property lottery The lottery the entrant won.
+ * @property choices One entry for each campsite the lottery lists.
+ */
 data class LotteryReservationSelection(val lottery: Lottery, val choices: List<ReservationCampsiteChoice>)
 
 /**

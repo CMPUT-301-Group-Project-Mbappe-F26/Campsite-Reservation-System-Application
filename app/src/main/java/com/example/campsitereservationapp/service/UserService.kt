@@ -16,26 +16,31 @@ import com.google.firebase.storage.FirebaseStorage
 import com.google.firebase.firestore.Source
 import kotlinx.coroutines.tasks.await
 
+/*
+ * Service class for user profiles in Firestore: guest sign-in, saving changes, deleting a profile and
+ * looking up other users.
+ *
+ * Outstanding issues: reading other users' profiles relies on Firestore rules allowing it.
+ */
+
 /**
  * Handles [User] profiles stored at `users/{id}` in Firestore.
  *
  * Signs in a guest account on first launch, saves profile changes, and looks up other
  * users' profiles so owners and admins can see names instead of IDs.
- *
- * Outstanding issues: reading other users' profiles relies on Firestore rules allowing it.
  */
 class UserService(
     private val auth: FirebaseAuth = FirebaseAuth.getInstance(),
     private val db: FirebaseFirestore = FirebaseFirestore.getInstance()
 ) {
-    // A missing profile should return to Welcome instead of recreating a deleted profile.
+    /** A missing profile should return to Welcome instead of recreating a deleted profile. */
     suspend fun loadCurrentUser(): User? {
         val account = auth.currentUser ?: return null
         val profile = db.collection("users").document(account.uid).get().await().toObject(User::class.java)
         if (profile == null && auth.currentUser?.uid == account.uid) auth.signOut()
         return profile
     }
-    // Loads the current profile or creates one for a guest.
+    /** Loads the current profile or creates one for a guest. */
     suspend fun getOrCreateUser(): User {
         val currentUser = auth.currentUser
             ?: auth.signInAnonymously().await().user
@@ -48,7 +53,7 @@ class UserService(
         return newUser
     }
 
-    // Saves profile changes for the signed-in user.
+    /** Saves profile changes for the signed-in user. */
     suspend fun updateUser(user: User): User {
         val uid = auth.currentUser?.uid ?: throw Exception("Not signed in")
         require(user.id == uid)
@@ -74,7 +79,7 @@ class UserService(
         }.await()
     }
 
-    // Removes the entrant's waiting-list entries and cancels active bookings before deleting the profile.
+    /** Removes the entrant's waiting-list entries and cancels active bookings before deleting the profile. */
     suspend fun deleteProfile() {
         val account = checkNotNull(auth.currentUser) { "Not signed in" }
         val uid = account.uid

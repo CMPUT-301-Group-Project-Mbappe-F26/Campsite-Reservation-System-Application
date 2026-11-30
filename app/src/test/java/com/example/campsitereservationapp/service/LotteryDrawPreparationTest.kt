@@ -9,6 +9,12 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 import java.time.Instant
 
+/*
+ * Unit tests for when the draw opens and how its result is saved.
+ *
+ * Outstanding issues: none known.
+ */
+
 class LotteryDrawPreparationTest {
     private val lottery = Lottery(
         numberOfWinners = 2, registrationEndDate = "2027-04-07",

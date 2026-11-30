@@ -44,6 +44,13 @@ import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withTimeoutOrNull
 
+/*
+ * Shows one user's profile to an admin, with buttons to remove the profile (US 03.02.01) or, for a
+ * campsite owner, to remove them as an owner (US 03.07.01).
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Shows one profile's details to an admin, with a Remove button unless it is the admin's own,
  * and a Remove owner button on other campsite owners' profiles (US 03.07.01).

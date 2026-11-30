@@ -20,6 +20,8 @@ import org.junit.runner.RunWith
  * Intent tests for US 01.07.01: an entrant cancels a reservation from its details screen.
  * The screen is given a sample reservation and a stand-in cancel action, so no Firebase
  * data is needed.
+ *
+ * Outstanding issues: none known.
  */
 @RunWith(AndroidJUnit4::class)
 class CancelReservationIntentTest {

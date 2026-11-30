@@ -3,6 +3,12 @@ package com.example.campsitereservationapp.model
 import org.junit.Assert.*
 import org.junit.Test
 
+/*
+ * Unit tests for which campsites and nights a lottery winner can choose.
+ *
+ * Outstanding issues: none known.
+ */
+
 /** Regression coverage for shared-lottery selection, occupied dates, and campsite eligibility. */
 class LotteryReservationSelectionTest {
     private val today = "2027-06-01"

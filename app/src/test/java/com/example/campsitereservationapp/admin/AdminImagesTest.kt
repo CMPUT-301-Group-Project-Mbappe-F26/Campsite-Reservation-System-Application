@@ -8,6 +8,8 @@ import org.junit.Test
 /*
  * Unit tests for adminImages, which collects every uploaded image an admin browses
  * (US 03.06.01): campsite promo photos and profile photos, with what each belongs to.
+ *
+ * Outstanding issues: none known.
  */
 class AdminImagesTest {
 

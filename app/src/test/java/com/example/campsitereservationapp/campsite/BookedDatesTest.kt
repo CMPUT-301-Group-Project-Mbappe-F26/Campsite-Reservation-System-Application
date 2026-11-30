@@ -12,6 +12,8 @@ import org.junit.Test
 /*
  * Unit tests for the owner's booked-dates calendar (US 02.06.01): which nights count as
  * booked, who holds them, and the month layout and navigation.
+ *
+ * Outstanding issues: none known.
  */
 class BookedDatesTest {
 

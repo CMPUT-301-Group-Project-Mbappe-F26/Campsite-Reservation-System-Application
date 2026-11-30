@@ -16,6 +16,8 @@ import org.junit.runner.RunWith
  * Intent tests for US 01.06.01 and US 01.06.02: an entrant views their active and past
  * reservations and opens one.
  * The screens are given sample reservations directly, so no Firebase data is needed.
+ *
+ * Outstanding issues: none known.
  */
 @RunWith(AndroidJUnit4::class)
 class MyReservationsIntentTest {

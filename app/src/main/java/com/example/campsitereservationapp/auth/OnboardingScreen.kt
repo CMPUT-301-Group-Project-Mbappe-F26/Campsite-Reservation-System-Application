@@ -63,6 +63,13 @@ import kotlinx.coroutines.launch
 import kotlin.math.cos
 import kotlin.math.sin
 
+/*
+ * First-launch onboarding: three illustrated pages explaining how lotteries work, and the stored flag
+ * that remembers the user has seen them.
+ *
+ * Outstanding issues: none known.
+ */
+
 private const val PREFS = "pinedraw_prefs"
 private const val KEY_ONBOARDED = "onboarding_complete"
 

@@ -18,6 +18,8 @@ import org.junit.runner.RunWith
 /*
  * Intent tests for US 03.05.01 (admin browses profiles) and US 03.02.01 (admin removes a
  * profile). The list is given sample profiles directly, so no Firebase data is needed.
+ *
+ * Outstanding issues: none known.
  */
 @RunWith(AndroidJUnit4::class)
 class AdminProfilesIntentTest {

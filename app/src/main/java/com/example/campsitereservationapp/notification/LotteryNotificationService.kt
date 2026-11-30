@@ -20,6 +20,14 @@ import com.example.campsitereservationapp.model.formatReservationDate
 import com.google.firebase.firestore.FirebaseFirestore
 import com.google.firebase.firestore.ListenerRegistration
 
+/*
+ * Shows a phone notification when the user wins or loses a lottery, by listening to their lotteries in
+ * Firestore.
+ *
+ * Outstanding issues: notifications only arrive while the app is running, because there is no push
+ * messaging service.
+ */
+
 /**
  * Represents whether a user won or lost a lottery.
  */
@@ -48,7 +56,7 @@ class LotteryNotificationService(private val context: Context) {
     private val db = FirebaseFirestore.getInstance()
     private val seen = context.getSharedPreferences("lottery_notifications", Context.MODE_PRIVATE)
 
-    // Watches lottery results until the activity removes the listener.
+    /** Watches lottery results until the activity removes the listener. */
     fun listen(user: User): ListenerRegistration? {
         if (!user.notificationsEnabled) return null
         createChannel()

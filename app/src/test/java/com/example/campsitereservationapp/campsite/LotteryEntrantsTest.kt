@@ -7,6 +7,8 @@ import org.junit.Test
 /*
  * Unit tests for lotteryEntrants, which turns a lottery's waiting list into the
  * names a campsite owner sees (US 02.09.01).
+ *
+ * Outstanding issues: none known.
  */
 class LotteryEntrantsTest {
 

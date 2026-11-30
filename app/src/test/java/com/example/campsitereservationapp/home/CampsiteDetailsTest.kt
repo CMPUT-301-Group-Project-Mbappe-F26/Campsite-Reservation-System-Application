@@ -4,6 +4,12 @@ import com.example.campsitereservationapp.model.Campsite
 import org.junit.Assert.*
 import org.junit.Test
 
+/*
+ * Unit tests for who can view a campsite, who sees the owner controls, and the back button label.
+ *
+ * Outstanding issues: none known.
+ */
+
 class CampsiteDetailsTest {
 
     private val publishedCampsite = Campsite(

@@ -1,5 +1,11 @@
 package com.example.campsitereservationapp.model
 
+/*
+ * Model class for a campsite listing, stored at campsites/{id} in Firestore.
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Stores information about a campsite and its owner.
  *

@@ -42,6 +42,12 @@ import com.google.firebase.auth.FirebaseAuth
 import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.withTimeoutOrNull
 
+/*
+ * Lists the campsites owned by the signed-in user in host mode.
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Loads and displays the signed-in owner's campsites.
  *
@@ -141,7 +147,7 @@ fun MyCampsitesScreen(
     }
 }
 
-// Keeps the owner ID updated when the signed-in account changes.
+/** Keeps the owner ID updated when the signed-in account changes. */
 @Composable
 internal fun rememberCampsiteOwnerId(): String? {
     val auth = remember { FirebaseAuth.getInstance() }

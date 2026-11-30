@@ -9,6 +9,8 @@ import org.junit.Test
 /*
  * Unit tests for cancelling a reservation (US 01.07.01): who can cancel and when, how the
  * status is shown, and that a cancelled stay frees its nights and its spot in the lottery.
+ *
+ * Outstanding issues: none known.
  */
 class CancelReservationTest {
     private val today = "2027-06-01"

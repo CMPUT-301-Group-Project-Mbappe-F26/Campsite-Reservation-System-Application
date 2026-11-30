@@ -7,6 +7,8 @@ import org.junit.Test
 /*
  * Unit tests for currentLottery, which picks the lottery whose waiting list a campsite
  * owner sees (US 02.09.01).
+ *
+ * Outstanding issues: none known.
  */
 class CurrentLotteryTest {
 

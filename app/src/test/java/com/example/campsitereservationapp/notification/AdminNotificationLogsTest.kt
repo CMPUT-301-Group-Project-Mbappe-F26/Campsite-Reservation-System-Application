@@ -4,6 +4,12 @@ import org.junit.Assert.assertEquals
 import org.junit.Test
 import java.util.Date
 
+/*
+ * Unit tests for sorting, searching and filtering the admin notification log.
+ *
+ * Outstanding issues: none known.
+ */
+
 class AdminNotificationLogsTest {
     private val ownerLog = AdminNotificationLog(
         id = "owner",

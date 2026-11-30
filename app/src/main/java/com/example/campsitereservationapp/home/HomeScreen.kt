@@ -67,6 +67,13 @@ import com.example.campsitereservationapp.ui.theme.PinedrawSpacing
 import java.util.Calendar
 import java.util.Locale
 
+/*
+ * Discover tab: greets the user, lists published campsites with search and filters, and opens the map
+ * and the QR scanner.
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Displays the Discover screen where users can browse and search campsites.
  *

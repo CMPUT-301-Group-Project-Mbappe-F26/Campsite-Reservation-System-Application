@@ -2,6 +2,12 @@ package com.example.campsitereservationapp.service
 
 import com.example.campsitereservationapp.model.*
 
+/*
+ * Rules for shared lotteries: inviting another owner's campsite, accepting, declining and withdrawing.
+ *
+ * Outstanding issues: none known.
+ */
+
 /** Common terms for which a contributing owner must explicitly give consent again after a change. */
 internal fun lotteryTermsChanged(before: Lottery, after: Lottery): Boolean =
     listOf(before.registrationStartDate, before.registrationEndDate, before.bookingStartDate, before.bookingEndDate,

@@ -11,6 +11,8 @@ import org.junit.Test
 /*
  * Unit tests for the review list on a campsite (US 01.13.02) and the lists an admin removes
  * ratings and reviews from (US 03.09.01, US 03.10.01).
+ *
+ * Outstanding issues: none known.
  */
 class FeedbackEntriesTest {
 

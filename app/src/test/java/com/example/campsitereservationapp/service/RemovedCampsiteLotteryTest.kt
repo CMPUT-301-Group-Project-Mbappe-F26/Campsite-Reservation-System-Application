@@ -8,6 +8,8 @@ import org.junit.Test
 /*
  * Unit tests for how a campsite's lotteries are closed when an admin removes it
  * (US 03.01.01): active lotteries are closed and their waiting lists cleared.
+ *
+ * Outstanding issues: none known.
  */
 class RemovedCampsiteLotteryTest {
 

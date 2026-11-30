@@ -8,6 +8,12 @@ import java.text.SimpleDateFormat
 import java.util.Locale
 import java.util.TimeZone
 
+/*
+ * Unit tests for the rules for leaving a lottery waiting list.
+ *
+ * Outstanding issues: none known.
+ */
+
 class WaitingListLeaveTest {
     private val lottery = Lottery(
         id = "lottery",

@@ -8,6 +8,8 @@ import org.junit.Test
 /*
  * Unit tests for rating and reviewing a stay (US 01.13.01, US 01.13.02) and for a campsite's
  * average when a rating is added or removed (US 03.09.01).
+ *
+ * Outstanding issues: none known.
  */
 class FeedbackTest {
 

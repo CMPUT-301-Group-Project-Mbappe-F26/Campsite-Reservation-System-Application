@@ -13,6 +13,13 @@ import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withTimeout
 
+/*
+ * ViewModel for shared lotteries: loads a campsite's shared lotteries and the campsites that can be
+ * invited, and applies invite, accept, decline and withdraw actions.
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Coordinates owner invitations and membership, keeping Firebase out of the view.
  * @property listings Accepted lotteries and pending invitations for the displayed owned campsite.

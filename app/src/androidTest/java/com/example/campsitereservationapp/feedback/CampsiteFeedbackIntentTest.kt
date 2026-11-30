@@ -18,6 +18,8 @@ import org.junit.runner.RunWith
  * Intent tests for the reviews on a campsite (US 01.13.02) and for an admin removing ratings
  * (US 03.09.01) and reviews (US 03.10.01). The lists are given sample data directly, so no
  * Firebase data is needed.
+ *
+ * Outstanding issues: none known.
  */
 @RunWith(AndroidJUnit4::class)
 class CampsiteFeedbackIntentTest {

@@ -8,6 +8,8 @@ import org.junit.Test
 /*
  * Unit tests for what an admin can see when opening a campsite from the Admin
  * Dashboard (US 03.04.01).
+ *
+ * Outstanding issues: none known.
  */
 class AdminCampsiteAccessTest {
 

@@ -1,5 +1,12 @@
 package com.example.campsitereservationapp.model
 
+/*
+ * Model class for a lottery, stored at lotteries/{id} in Firestore, with helpers for the campsites it
+ * offers and who owns them.
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * An owner's lottery for reservation opportunities at one or more campsites, stored at
  * `lotteries/{id}` in Firestore. Linked users and campsites are referenced by ID.

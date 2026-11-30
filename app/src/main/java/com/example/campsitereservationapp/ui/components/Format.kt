@@ -18,6 +18,12 @@ import androidx.compose.material.icons.rounded.Wifi
 import androidx.compose.ui.graphics.vector.ImageVector
 import java.util.Locale
 
+/*
+ * Shared formatting helpers for prices and amenity icons.
+ *
+ * Outstanding issues: none known.
+ */
+
 /** Nightly price as whole dollars, capped so bad data can't break a layout. */
 fun formatPrice(price: Double): String = when {
     price.isNaN() || price < 0 -> "$0"

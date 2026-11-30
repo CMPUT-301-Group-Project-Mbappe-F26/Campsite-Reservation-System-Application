@@ -19,6 +19,8 @@ import org.junit.runner.RunWith
  * Intent tests for US 02.11.01: a campsite owner types a policy on their campsite view
  * (US 02.01.04), and it is only saved after they confirm. Saving is replaced with a
  * stand-in, so no Firebase data is needed.
+ *
+ * Outstanding issues: none known.
  */
 @RunWith(AndroidJUnit4::class)
 class OwnerPolicyEditorIntentTest {

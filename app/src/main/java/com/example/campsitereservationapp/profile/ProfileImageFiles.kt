@@ -11,6 +11,12 @@ import java.io.ByteArrayInputStream
 import java.io.ByteArrayOutputStream
 import java.io.InputStream
 
+/*
+ * Reads, checks, rotates and shrinks a picked photo into a small JPEG before it is uploaded.
+ *
+ * Outstanding issues: none known.
+ */
+
 private const val MAX_SOURCE_BYTES = 20 * 1024 * 1024
 
 /** Reads only the selected local image; large sources are rejected before decoding. */

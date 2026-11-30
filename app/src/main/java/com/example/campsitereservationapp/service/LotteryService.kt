@@ -15,6 +15,15 @@ import java.util.Calendar
 import java.util.Locale
 import java.util.TimeZone
 
+/*
+ * Service class for lotteries in Firestore: create, edit, delete, list open lotteries, join or leave a
+ * waiting list, and run the draw. Also holds the date and capacity rules they use.
+ *
+ * Outstanding issues: draws are run by the hourly GitHub Actions workflow
+ * (docs/lottery-scheduler.md), which can be delayed, so winners may be picked up to about an hour
+ * after registration closes.
+ */
+
 /**
  * Creates, joins, and draws [Lottery] documents in Firestore.
  *
@@ -341,7 +350,13 @@ class LotteryService {
     }
 }
 
-/** A lottery paired with the campsite information required by the entrant UI. */
+/**
+ * A lottery paired with the campsite information required by the entrant UI.
+ *
+ * @property lottery The open lottery.
+ * @property campsite The campsite the lottery was opened from.
+ * @property campsites Every campsite the lottery offers.
+ */
 data class LotteryListing(val lottery: Lottery, val campsite: Campsite, val campsites: List<Campsite> = listOf(campsite))
 
 /**

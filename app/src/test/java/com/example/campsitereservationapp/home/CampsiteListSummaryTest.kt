@@ -4,6 +4,13 @@ import com.example.campsitereservationapp.model.Campsite
 import org.junit.Assert.*
 import org.junit.Test
 
+/*
+ * Unit tests for the Discover list: only published campsites appear, and each summary shows the right
+ * details and rating.
+ *
+ * Outstanding issues: none known.
+ */
+
 class CampsiteListSummaryTest {
 
     private val campsites = listOf(

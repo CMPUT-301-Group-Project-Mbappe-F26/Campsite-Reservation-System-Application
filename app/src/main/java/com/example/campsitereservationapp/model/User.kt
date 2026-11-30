@@ -2,14 +2,18 @@ package com.example.campsitereservationapp.model
 
 import com.google.firebase.firestore.PropertyName
 
+/*
+ * Model class for a user profile, stored at users/{id} in Firestore.
+ *
+ * Outstanding issues: there is no in-app way to grant [isAdmin]; it is set by hand in the Firebase
+ * console, and Firestore security rules must stop users granting it to themselves.
+ */
+
 /**
  * A Pinedraw account profile, stored at `users/{id}` in Firestore.
  *
  * Every device gets a profile on first launch (see UserService). The same account can
  * act as an entrant, a campsite owner, and an admin.
- *
- * Outstanding issues: there is no in-app way to grant [isAdmin]; it is set by hand in
- * the Firebase console, and Firestore security rules must stop users granting it to themselves.
  *
  * @property id Firebase Authentication UID, also the Firestore document ID.
  * @property name Display name shown to campsite owners and admins.
@@ -28,11 +32,13 @@ data class User(
     val email: String = "",
     val phone: String = "",
     val city: String = "",
-    // Same fix as isAdmin below, so the field is saved and read as isOwner.
+    /** Same fix as isAdmin below, so the field is saved and read as isOwner. */
     @get:PropertyName("isOwner") @field:PropertyName("isOwner")
     val isOwner: Boolean = false,
     val notificationsEnabled: Boolean = true,
-    // Keeps the Firestore field name as isAdmin; Kotlin would otherwise save it as "admin" and never read it back.
+    /**
+     * Keeps the Firestore field name as isAdmin; Kotlin would otherwise save it as "admin" and never read it back.
+     */
     @get:PropertyName("isAdmin") @field:PropertyName("isAdmin")
     val isAdmin: Boolean = false,
     val profileImageUrl: String = "",

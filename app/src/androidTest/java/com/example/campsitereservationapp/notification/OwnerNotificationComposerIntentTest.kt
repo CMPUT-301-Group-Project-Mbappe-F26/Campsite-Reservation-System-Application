@@ -16,6 +16,12 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 
+/*
+ * Intent tests for the form an owner uses to notify their lottery's entrants (US 02.05.01).
+ *
+ * Outstanding issues: none known.
+ */
+
 @RunWith(AndroidJUnit4::class)
 class OwnerNotificationComposerIntentTest {
     @get:Rule

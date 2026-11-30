@@ -11,6 +11,8 @@ import org.junit.runner.RunWith
 /*
  * Intent tests for US 02.09.01: a campsite owner views the entrants on their lottery's
  * waiting list. The list is given sample entrants directly, so no Firebase data is needed.
+ *
+ * Outstanding issues: none known.
  */
 @RunWith(AndroidJUnit4::class)
 class LotteryEntrantListTest {

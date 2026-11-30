@@ -42,6 +42,12 @@ import com.example.campsitereservationapp.ui.theme.PinedrawSpacing
 import java.util.Calendar
 import java.util.Locale
 
+/*
+ * Bottom sheet where entrants filter campsites by location, dates and party size (US 01.01.03).
+ *
+ * Outstanding issues: none known.
+ */
+
 private val quickLocations = listOf("Banff", "Jasper", "Canmore", "Waterton", "Edmonton")
 
 /**

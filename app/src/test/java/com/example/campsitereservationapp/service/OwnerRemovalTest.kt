@@ -14,6 +14,8 @@ import org.junit.Test
 /*
  * Unit tests for removing a campsite owner who violates app policy (US 03.07.01): who can be
  * removed, which reservations are cancelled, how lotteries change, and the messages shown.
+ *
+ * Outstanding issues: none known.
  */
 class OwnerRemovalTest {
 

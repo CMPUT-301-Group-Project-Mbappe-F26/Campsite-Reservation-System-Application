@@ -14,6 +14,13 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
+/*
+ * The Pinedraw design system: colours, spacing, sizes, corner radii, typography and the Material theme
+ * built from them.
+ *
+ * Outstanding issues: none known.
+ */
+
 /** Colours from the Pinedraw design system. */
 object PinedrawColors {
     val Background = Color(0xFF06110B)

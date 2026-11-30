@@ -11,6 +11,8 @@ import org.junit.Test
  * Unit tests for the campsite map (WOW factor): distances, which campsites are within the
  * chosen distance, place lookup from campsites, map areas, and the text the map shows.
  * Uses real Alberta coordinates so the distances can be checked against a map.
+ *
+ * Outstanding issues: none known.
  */
 class CampsiteMapTest {
 

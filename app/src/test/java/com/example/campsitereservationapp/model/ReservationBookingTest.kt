@@ -7,6 +7,12 @@ import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
+/*
+ * Unit tests for reservation nights, open nights and the reservation validation rules.
+ *
+ * Outstanding issues: none known.
+ */
+
 class ReservationBookingTest {
     private val today = "2027-05-01"
     private val campsite = Campsite(requireRulesAcceptance = true)

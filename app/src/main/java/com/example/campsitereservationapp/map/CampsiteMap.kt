@@ -58,6 +58,11 @@ data class MapCampsite(val campsite: Campsite, val point: MapPoint, val distance
 
 /**
  * The edges of the area the map should show.
+ *
+ * @property north Northern edge, in degrees latitude.
+ * @property south Southern edge, in degrees latitude.
+ * @property east Eastern edge, in degrees longitude.
+ * @property west Western edge, in degrees longitude.
  */
 data class MapBounds(val north: Double, val south: Double, val east: Double, val west: Double)
 

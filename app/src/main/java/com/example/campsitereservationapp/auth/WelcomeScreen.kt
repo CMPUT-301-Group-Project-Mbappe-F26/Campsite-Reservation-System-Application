@@ -44,6 +44,12 @@ import com.example.campsitereservationapp.ui.theme.PinedrawColors
 import com.example.campsitereservationapp.ui.theme.PinedrawRadius
 import com.example.campsitereservationapp.ui.theme.PinedrawSpacing
 
+/*
+ * Welcome screen with the Pinedraw brand and the "Continue as guest" button.
+ *
+ * Outstanding issues: there is no sign-in with email or another provider; every user is a guest.
+ */
+
 /**
  * Welcome screen with the Pinedraw brand and a single "Continue as guest" action.
  *

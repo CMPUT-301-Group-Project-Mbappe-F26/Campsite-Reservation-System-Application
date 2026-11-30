@@ -10,6 +10,12 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
+/*
+ * Unit tests for checking lottery dates against a campsite's season.
+ *
+ * Outstanding issues: none known.
+ */
+
 class LotteryAvailabilityTest {
     private val campsite = Campsite(availableFrom = "2027-05-01", availableUntil = "2027-05-31")
 

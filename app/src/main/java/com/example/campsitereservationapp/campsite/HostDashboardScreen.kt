@@ -27,6 +27,12 @@ import com.example.campsitereservationapp.ui.components.StatusChip
 import com.example.campsitereservationapp.ui.theme.PinedrawColors
 import com.example.campsitereservationapp.ui.theme.PinedrawDimens
 
+/*
+ * Host mode home screen, where an owner registers a new campsite or manages their existing ones.
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Host mode home: register a new campsite or manage existing ones.
  *

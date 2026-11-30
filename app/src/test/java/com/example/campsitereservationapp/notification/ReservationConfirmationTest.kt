@@ -9,6 +9,12 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 import java.io.ByteArrayOutputStream
 
+/*
+ * Unit tests for reservation confirmation messages and the reservation CSV file.
+ *
+ * Outstanding issues: none known.
+ */
+
 class ReservationConfirmationTest {
     private val campsite = Campsite(
         name = "Pyramid \"Lake\" Hideaway",

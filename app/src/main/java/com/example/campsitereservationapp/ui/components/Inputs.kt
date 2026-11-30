@@ -35,6 +35,12 @@ import com.example.campsitereservationapp.ui.theme.PinedrawColors
 import com.example.campsitereservationapp.ui.theme.PinedrawDimens
 import com.example.campsitereservationapp.ui.theme.PinedrawRadius
 
+/*
+ * Shared input components: text fields, segmented tabs, selectable chips and a number stepper.
+ *
+ * Outstanding issues: none known.
+ */
+
 /** Shared colours for every text field. */
 @Composable
 fun pinedrawFieldColors() = OutlinedTextFieldDefaults.colors(

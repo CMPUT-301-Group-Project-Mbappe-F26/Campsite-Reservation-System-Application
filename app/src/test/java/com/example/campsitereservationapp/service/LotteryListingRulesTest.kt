@@ -8,6 +8,12 @@ import com.example.campsitereservationapp.model.isNightOpen
 import org.junit.Assert.*
 import org.junit.Test
 
+/*
+ * Unit tests for the campsites a lottery can list, waiting-list limits and editing a listing.
+ *
+ * Outstanding issues: none known.
+ */
+
 class LotteryListingRulesTest {
     private val site = Campsite(id = "a", ownerId = "owner", name = "First", maxOccupancy = 8,
         availableFrom = "2027-05-01", availableUntil = "2027-05-31")

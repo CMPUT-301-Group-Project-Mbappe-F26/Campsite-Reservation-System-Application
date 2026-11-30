@@ -4,6 +4,12 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
+/*
+ * Unit tests for checking a stored profile photo path belongs to the current user.
+ *
+ * Outstanding issues: none known.
+ */
+
 class ProfileImagePathTest {
     @Test
     fun cleanupAcceptsOnlyTheCurrentUsersProfileFolder() {

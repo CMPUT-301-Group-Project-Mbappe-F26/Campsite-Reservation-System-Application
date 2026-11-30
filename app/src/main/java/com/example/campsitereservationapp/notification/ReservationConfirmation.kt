@@ -6,6 +6,13 @@ import com.example.campsitereservationapp.model.formatReservationDate
 import java.io.OutputStream
 import java.util.Locale
 
+/*
+ * Builds the confirmation and cancellation messages for a reservation, and the CSV file of its details
+ * an entrant can save.
+ *
+ * Outstanding issues: none known.
+ */
+
 /** Builds the reservation details used by the entrant notification. */
 internal fun reservationConfirmationMessage(
     campsite: Campsite,

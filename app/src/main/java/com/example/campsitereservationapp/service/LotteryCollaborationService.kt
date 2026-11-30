@@ -7,7 +7,18 @@ import com.google.firebase.firestore.FieldValue
 import com.google.firebase.firestore.FirebaseFirestore
 import kotlinx.coroutines.tasks.await
 
-/** A shared lottery and the current campsites needed to render its owner controls. */
+/*
+ * Service class that saves shared-lottery invitations and responses in Firestore transactions.
+ *
+ * Outstanding issues: none known.
+ */
+
+/**
+ * A shared lottery and the current campsites needed to render its owner controls.
+ *
+ * @property lottery The shared lottery.
+ * @property campsites The campsites it currently lists or has invited.
+ */
 data class LotteryCollaborationListing(val lottery: Lottery, val campsites: List<Campsite>)
 
 /** Supported owner actions; every mutation checks the current actor, revision and draw state. */

@@ -36,6 +36,15 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
+/*
+ * Entry point of the app. Signs the device in, loads the user's profile, shows onboarding and the
+ * welcome screen on first launch, then hands over to MainScreen. Also starts lottery result
+ * notifications and opens the reserve screen when one is tapped.
+ *
+ * Outstanding issues: accounts are anonymous Firebase guest accounts tied to the device, so
+ * reinstalling the app starts a new profile.
+ */
+
 /**
  * Main activity that starts the application.
  */

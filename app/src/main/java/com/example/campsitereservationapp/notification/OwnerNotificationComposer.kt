@@ -36,6 +36,12 @@ import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withTimeoutOrNull
 
+/*
+ * Form a campsite owner uses to send a notification to the entrants in their lottery (US 02.05.01).
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Displays the form that campsite owners use to send notifications
  * to entrants participating in their lottery.

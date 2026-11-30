@@ -40,6 +40,13 @@ import kotlinx.coroutines.CancellationException
 import java.text.SimpleDateFormat
 import java.util.Locale
 
+/*
+ * Lets an admin browse, search and filter the log of every notification sent by the system or by
+ * campsite owners (US 03.08.01).
+ *
+ * Outstanding issues: none known.
+ */
+
 // Notification audit screen for issue #58. It follows the notification log wiki mockup.
 /**
  * Displays notification logs for administrators.

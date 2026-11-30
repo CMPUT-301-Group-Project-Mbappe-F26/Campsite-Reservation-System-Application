@@ -14,6 +14,13 @@ import com.google.firebase.firestore.FirebaseFirestoreException
 import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.launch
 
+/*
+ * ViewModel that saves, updates and deletes lotteries through LotteryService and reports the result to
+ * the lottery form.
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Coordinates lottery submission and exposes its result as Compose-observable state.
  *

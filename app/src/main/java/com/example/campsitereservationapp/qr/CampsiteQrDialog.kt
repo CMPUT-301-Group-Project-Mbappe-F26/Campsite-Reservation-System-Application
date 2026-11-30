@@ -30,6 +30,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.unit.dp
 
+/*
+ * Popup that shows a campsite's QR code so the owner can share it (US 02.01.02).
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Displays a campsite's QR code in a popup.
  *

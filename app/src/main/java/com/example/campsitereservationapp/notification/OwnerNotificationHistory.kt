@@ -26,6 +26,22 @@ import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 
+/*
+ * Shows a campsite owner the notifications they have already sent, newest first.
+ *
+ * Outstanding issues: none known.
+ */
+
+/**
+ * A notification a campsite owner has sent, as shown in their history.
+ *
+ * @property id Firestore document ID of the notification.
+ * @property title The notification title.
+ * @property message The notification text.
+ * @property recipientCount How many entrants it was sent to.
+ * @property campsiteName Name of the campsite it was sent about.
+ * @property createdAt When it was sent, or null if the time is not saved yet.
+ */
 internal data class SentNotification(
     val id: String,
     val title: String,

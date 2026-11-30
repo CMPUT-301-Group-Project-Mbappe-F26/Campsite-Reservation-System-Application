@@ -4,6 +4,12 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Test
 
+/*
+ * Unit tests for validating an owner's notification before it is sent.
+ *
+ * Outstanding issues: none known.
+ */
+
 class OwnerNotificationTest {
     @Test
     fun validNotificationHasNoError() {

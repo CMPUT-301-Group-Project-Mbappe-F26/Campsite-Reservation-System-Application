@@ -4,6 +4,12 @@ import com.example.campsitereservationapp.model.*
 import org.junit.Assert.*
 import org.junit.Test
 
+/*
+ * Unit tests for who can read and send reservation messages, and message validation.
+ *
+ * Outstanding issues: none known.
+ */
+
 class ReservationConversationTest {
     private val booking = Reservation(id = "booking", entrantId = "guest", campsiteId = "site")
 

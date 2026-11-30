@@ -4,6 +4,12 @@ import org.junit.Assert.*
 import org.junit.Test
 import com.example.campsitereservationapp.model.Campsite
 
+/*
+ * Unit tests for the Discover filters: location, guests, dates and combinations of them.
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Tests campsite filter selections and date validation.
  */

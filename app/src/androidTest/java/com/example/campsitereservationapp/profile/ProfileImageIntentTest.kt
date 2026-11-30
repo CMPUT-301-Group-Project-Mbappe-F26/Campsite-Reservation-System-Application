@@ -22,6 +22,12 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 
+/*
+ * Intent tests for picking, saving and removing a profile photo, without writing to Firebase.
+ *
+ * Outstanding issues: none known.
+ */
+
 /** Exercises photo management with picker/save stand-ins, without writing to Firebase. */
 @RunWith(AndroidJUnit4::class)
 class ProfileImageIntentTest {

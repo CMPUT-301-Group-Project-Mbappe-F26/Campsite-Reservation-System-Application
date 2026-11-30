@@ -4,6 +4,12 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
+/*
+ * Unit tests for splitting reservations into active, past and cancelled lists.
+ *
+ * Outstanding issues: none known.
+ */
+
 class ReservationTest {
     private val today = "2026-11-01"
 

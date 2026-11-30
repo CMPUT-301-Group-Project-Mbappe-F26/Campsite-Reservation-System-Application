@@ -16,6 +16,12 @@ import com.google.firebase.firestore.FirebaseFirestore
 import com.google.firebase.firestore.Transaction
 import kotlinx.coroutines.tasks.await
 
+/*
+ * Service class for campsite ratings and reviews in Firestore.
+ *
+ * Outstanding issues: ratings and reviews are kept when their campsite is removed.
+ */
+
 /**
  * Saves and loads campsite ratings and reviews in Firestore (US 01.13.01, US 01.13.02), and
  * lets an admin remove them (US 03.09.01, US 03.10.01).
@@ -23,8 +29,6 @@ import kotlinx.coroutines.tasks.await
  * Ratings are stored at `ratings/{reservationId}` and reviews at `reviews/{reservationId}`.
  * Adding or removing a rating also updates the campsite's average in the same transaction,
  * so the two cannot disagree. The checks come from Feedback.kt.
- *
- * Outstanding issues: ratings and reviews are kept when their campsite is removed.
  */
 class FeedbackService {
     private val db = FirebaseFirestore.getInstance()
