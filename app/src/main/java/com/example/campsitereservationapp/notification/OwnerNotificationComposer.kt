@@ -36,6 +36,10 @@ import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withTimeoutOrNull
 
+/**
+ * Displays the form that campsite owners use to send notifications
+ * to entrants participating in their lottery.
+ */
 @Composable
 internal fun OwnerNotificationComposer(
     campsiteId: String,
