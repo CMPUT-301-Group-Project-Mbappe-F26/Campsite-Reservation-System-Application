@@ -24,6 +24,8 @@ import org.junit.runner.RunWith
 /*
  * Intent tests for the campsite map (WOW factor, mockup B04). The screen is given sample
  * Jasper campsites and a stand-in for the map, so no Firebase, GPS or map tiles are needed.
+ *
+ * Outstanding issues: none known.
  */
 @RunWith(AndroidJUnit4::class)
 class CampsiteMapIntentTest {

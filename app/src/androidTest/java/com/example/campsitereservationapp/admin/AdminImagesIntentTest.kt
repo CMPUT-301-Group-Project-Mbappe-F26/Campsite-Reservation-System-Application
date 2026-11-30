@@ -17,6 +17,8 @@ import org.junit.runner.RunWith
 /*
  * Intent tests for US 03.06.01 (admin browses uploaded images). The grid is given sample
  * images directly, so no Firebase data is needed.
+ *
+ * Outstanding issues: none known.
  */
 @RunWith(AndroidJUnit4::class)
 class AdminImagesIntentTest {

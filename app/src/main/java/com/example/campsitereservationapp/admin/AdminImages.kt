@@ -3,6 +3,13 @@ package com.example.campsitereservationapp.admin
 import com.example.campsitereservationapp.model.Campsite
 import com.example.campsitereservationapp.model.User
 
+/*
+ * Gathers every uploaded image (campsite photos and profile photos) into one list for the admin image
+ * browser (US 03.06.01).
+ *
+ * Outstanding issues: none known.
+ */
+
 /** Where an uploaded image is used. */
 enum class AdminImageSource(val label: String) {
     CAMPSITE("Campsite photo"),

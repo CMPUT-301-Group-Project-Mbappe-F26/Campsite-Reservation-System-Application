@@ -8,6 +8,12 @@ import java.text.SimpleDateFormat
 import java.util.Locale
 import java.util.TimeZone
 
+/*
+ * Rules that check a lottery's dates fit inside a campsite's season.
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Checks that a selected period fits inside a campsite's inclusive season dates.
  *

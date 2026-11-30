@@ -8,6 +8,8 @@ import org.junit.Test
 /*
  * Unit tests for an owner rejecting a reservation at their campsite (US 02.08.01): who can
  * reject and when, and where a rejected reservation is listed afterwards.
+ *
+ * Outstanding issues: none known.
  */
 class RejectReservationTest {
     private val today = "2027-06-01"

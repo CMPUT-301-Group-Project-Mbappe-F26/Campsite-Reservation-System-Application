@@ -4,6 +4,13 @@ import com.example.campsitereservationapp.model.*
 import org.junit.Assert.*
 import org.junit.Test
 
+/*
+ * Unit tests for shared-lottery invitations, consent and how they affect editing, capacity, joining and
+ * the draw.
+ *
+ * Outstanding issues: none known.
+ */
+
 /** Owner consent in isolation and its interactions with editing, capacity, joining, and winner selection. */
 class LotteryCollaborationTest {
     private val primary = Campsite(id = "primary", ownerId = "coordinator", maxOccupancy = 8, published = true)

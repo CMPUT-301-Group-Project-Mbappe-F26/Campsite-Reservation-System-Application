@@ -15,6 +15,8 @@ import org.junit.runner.RunWith
  * Intent tests for US 02.06.01: a campsite owner views the booked dates at their campsite
  * on a month calendar. The calendar is given sample booked nights directly, so no Firebase
  * data is needed.
+ *
+ * Outstanding issues: none known.
  */
 @RunWith(AndroidJUnit4::class)
 class BookedDatesIntentTest {

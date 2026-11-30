@@ -6,6 +6,12 @@ import com.google.firebase.firestore.Source
 import kotlinx.coroutines.tasks.await
 import java.util.Date
 
+/*
+ * Loads every sent notification for the admin notification log, with sorting and search helpers.
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Identifies whether a notification was sent by the system or a campsite owner.
  */

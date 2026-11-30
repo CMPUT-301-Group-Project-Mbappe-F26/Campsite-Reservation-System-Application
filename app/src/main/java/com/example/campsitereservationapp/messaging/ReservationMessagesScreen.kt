@@ -46,6 +46,13 @@ import kotlinx.coroutines.flow.collectLatest
 import java.util.UUID
 import java.text.DateFormat
 
+/*
+ * Conversation screens for reservation messages: the owner's list of conversations for a campsite and
+ * the chat screen both sides use.
+ *
+ * Outstanding issues: none known.
+ */
+
 // Shows the guests who booked this campsite and opens the selected reservation's chat.
 /**
  * Displays reservation conversations for campsite owners.
@@ -99,7 +106,7 @@ internal fun CampsiteMessagesScreen(campsiteId: String, onBack: () -> Unit, onOp
     }
 }
 
-// Loads the reservation and shows a live conversation between its guest and owner.
+/** Loads the reservation and shows a live conversation between its guest and owner. */
 @Composable
 internal fun ReservationMessagesScreen(reservationId: String, userId: String, onBack: () -> Unit) {
     val service = remember { MessageService() }
@@ -188,7 +195,7 @@ internal fun ReservationMessagesScreen(reservationId: String, userId: String, on
     }
 }
 
-// Keeps the draft on failure and reuses its message ID if the user retries a send.
+/** Keeps the draft on failure and reuses its message ID if the user retries a send. */
 @Composable
 internal fun ReservationMessageComposer(
     reservationId: String,

@@ -104,7 +104,7 @@ fun campsiteBookings(reservations: List<Reservation>, users: List<User>, today: 
     )
 }
 
-// Loads the campsite's reservations and the entrants who made them, and rejects one when asked.
+/** Loads the campsite's reservations and the entrants who made them, and rejects one when asked. */
 @Composable
 fun CampsiteReservationsSection(campsiteId: String) {
     val reservationService = remember { ReservationService() }

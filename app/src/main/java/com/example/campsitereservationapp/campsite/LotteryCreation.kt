@@ -65,6 +65,13 @@ import java.util.Locale
 import java.util.TimeZone
 import kotlinx.coroutines.launch
 
+/*
+ * Form an owner uses to create or edit a lottery: number of winners, the campsites offered, and the
+ * registration, booking and stay dates (US 02.02.01).
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Displays the owner's lottery form using the app's Pinedraw theme.
  *

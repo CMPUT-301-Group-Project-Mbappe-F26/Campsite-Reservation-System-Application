@@ -12,6 +12,12 @@ import java.io.ByteArrayInputStream
 import java.io.ByteArrayOutputStream
 import java.io.File
 
+/*
+ * Instrumented tests for reading, rotating and shrinking a picked profile photo.
+ *
+ * Outstanding issues: none known.
+ */
+
 @RunWith(AndroidJUnit4::class)
 class ProfileImageFilesTest {
     private fun jpeg(width: Int, height: Int): ByteArray {

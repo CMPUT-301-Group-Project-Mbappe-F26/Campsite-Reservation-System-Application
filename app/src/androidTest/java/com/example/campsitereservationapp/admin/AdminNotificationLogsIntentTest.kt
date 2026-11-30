@@ -14,6 +14,12 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import java.util.Date
 
+/*
+ * Intent tests for the admin notification log screen (US 03.08.01).
+ *
+ * Outstanding issues: none known.
+ */
+
 @RunWith(AndroidJUnit4::class)
 class AdminNotificationLogsIntentTest {
     @get:Rule

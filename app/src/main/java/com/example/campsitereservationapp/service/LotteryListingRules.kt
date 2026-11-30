@@ -6,6 +6,13 @@ import com.example.campsitereservationapp.model.offeredCampsiteIds
 import com.example.campsitereservationapp.model.MAX_LOTTERY_CAMPSITES
 import com.example.campsitereservationapp.model.campsiteOwnerId
 
+/*
+ * Rules for which campsites a lottery can list and how many winners and waiting-list places it can
+ * have.
+ *
+ * Outstanding issues: none known.
+ */
+
 /** Shared listing rules used by the form and the authoritative Firestore transaction. */
 internal fun lotteryListingError(lottery: Lottery, campsites: List<Campsite>): String? {
     val ids = lottery.offeredCampsiteIds()

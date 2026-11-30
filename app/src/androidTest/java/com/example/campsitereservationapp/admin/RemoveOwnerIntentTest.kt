@@ -21,6 +21,8 @@ import org.junit.runner.RunWith
 /*
  * Intent tests for US 03.07.01: an admin removes a campsite owner who violates app policy
  * from the owner's profile. The profile is given directly, so no Firebase data is needed.
+ *
+ * Outstanding issues: none known.
  */
 @RunWith(AndroidJUnit4::class)
 class RemoveOwnerIntentTest {

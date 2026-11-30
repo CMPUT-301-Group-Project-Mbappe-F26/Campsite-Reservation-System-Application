@@ -69,7 +69,7 @@ fun lotteryEntrants(registered: List<String>, users: List<User>): List<LotteryEn
     }
 }
 
-// Loads the campsite's current lottery and its entrants, and hides itself when there is no lottery.
+/** Loads the campsite's current lottery and its entrants, and hides itself when there is no lottery. */
 @Composable
 fun LotteryEntrantsSection(campsiteId: String) {
     val lotteryService = remember { LotteryService() }

@@ -16,6 +16,12 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 
+/*
+ * Intent tests for shared-lottery controls, with callbacks in place of Firebase.
+ *
+ * Outstanding issues: none known.
+ */
+
 /** Role visibility and explicit consent, using callbacks without Firebase. */
 @RunWith(AndroidJUnit4::class)
 class LotteryCollaborationIntentTest {

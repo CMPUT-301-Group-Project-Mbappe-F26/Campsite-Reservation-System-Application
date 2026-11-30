@@ -56,6 +56,13 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withTimeoutOrNull
 import java.util.Locale
 
+/*
+ * Reserve flow for a lottery winner: choose a campsite and dates, accept the rules and confirm, or
+ * decline the spot (US 01.04.01).
+ *
+ * Outstanding issues: none known.
+ */
+
 private const val DAY_MILLIS = 24 * 60 * 60 * 1000L
 
 /*
@@ -347,7 +354,7 @@ internal fun ColumnScope.ReservationConfirmation(
     }
 }
 
-// Returns to the screen the winner came from.
+/** Returns to the screen the winner came from. */
 @Composable
 internal fun ReserveBackButton(onBack: () -> Unit, label: String = "Back", enabled: Boolean = true) {
     PinedrawTextButton(

@@ -44,6 +44,12 @@ import com.example.campsitereservationapp.ui.theme.PinedrawDimens
 import com.example.campsitereservationapp.ui.theme.PinedrawRadius
 import com.example.campsitereservationapp.ui.theme.PinedrawSpacing
 
+/*
+ * Shared layout components: the background, screen scaffold, top bar, headers, cards and list rows.
+ *
+ * Outstanding issues: none known.
+ */
+
 /** Full-screen forest gradient that sits behind every screen. */
 @Composable
 fun PinedrawBackground(modifier: Modifier = Modifier, content: @Composable BoxScope.() -> Unit) {

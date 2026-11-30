@@ -25,6 +25,13 @@ import com.example.campsitereservationapp.ui.components.PinedrawButton
 import com.example.campsitereservationapp.ui.components.PinedrawDialog
 import com.example.campsitereservationapp.ui.components.PinedrawTextButton
 
+/*
+ * Owner controls on a campsite's details screen for shared lotteries: invite another owner's campsite,
+ * accept or decline an invitation, and withdraw.
+ *
+ * Outstanding issues: none known.
+ */
+
 /** Loads collaboration controls only from an owned campsite's details screen. */
 @Composable
 fun LotteryCollaborationSection(campsite: Campsite, refresh: Int, onChanged: () -> Unit) {

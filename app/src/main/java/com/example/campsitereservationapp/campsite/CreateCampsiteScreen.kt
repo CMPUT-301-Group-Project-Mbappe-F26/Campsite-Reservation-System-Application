@@ -68,6 +68,13 @@ import java.util.Date
 import java.util.TimeZone
 import java.util.Locale
 
+/*
+ * Four-step wizard (basics, location, photos, rules) for registering a new campsite or editing an
+ * existing one (US 02.01.01).
+ *
+ * Outstanding issues: latitude and longitude are typed in by hand; there is no map picker.
+ */
+
 /**
  * Four-step wizard (basics, location, photos, rules) used to register or edit a campsite.
  */

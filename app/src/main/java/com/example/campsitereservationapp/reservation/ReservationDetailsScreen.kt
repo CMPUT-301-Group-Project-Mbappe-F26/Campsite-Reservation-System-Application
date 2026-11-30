@@ -73,6 +73,8 @@ import kotlinx.coroutines.withTimeoutOrNull
  * shows reservations belonging to the signed-in entrant. [ReservationDetailsContent] only
  * draws them, so intent tests can check the screen without Firebase.
  *
+ *
+ * Outstanding issues: none known.
  */
 
 /**

@@ -6,6 +6,8 @@ import org.junit.Test
 
 /*
  * Unit tests for who an admin may remove (US 03.02.01).
+ *
+ * Outstanding issues: none known.
  */
 class AdminProfileRemovalTest {
 

@@ -43,6 +43,12 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.tasks.await
 import kotlinx.coroutines.withContext
 
+/*
+ * Lets a user pick, preview, save or remove their profile photo.
+ *
+ * Outstanding issues: none known.
+ */
+
 /** Draft changes stay local until Save; cancellation preserves the current saved image. */
 @Composable
 internal fun ProfileImageEditor(

@@ -31,6 +31,12 @@ import com.example.campsitereservationapp.ui.theme.PinedrawColors
 import com.example.campsitereservationapp.ui.theme.PinedrawDimens
 import com.example.campsitereservationapp.ui.theme.PinedrawRadius
 
+/*
+ * Shared button components in the Pinedraw style.
+ *
+ * Outstanding issues: none known.
+ */
+
 /** Visual style of a [PinedrawButton]. */
 enum class ButtonStyle { Primary, Secondary, Ghost, Destructive, SoftDestructive, Host }
 

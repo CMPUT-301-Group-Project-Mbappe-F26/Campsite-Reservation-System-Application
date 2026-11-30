@@ -4,6 +4,12 @@ import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Test
 
+/*
+ * Unit tests for the number of winners a lottery can have compared with campsite capacity.
+ *
+ * Outstanding issues: none known.
+ */
+
 class LotteryCapacityTest {
     @Test
     fun manualCapacityMustBeStrictlyBelowMaximum() {

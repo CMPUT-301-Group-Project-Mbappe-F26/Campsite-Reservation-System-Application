@@ -4,6 +4,12 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Test
 
+/*
+ * Unit tests for creating and reading campsite QR codes.
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Tests the functions used to create and read campsite QR codes.
  */

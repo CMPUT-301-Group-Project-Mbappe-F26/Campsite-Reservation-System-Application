@@ -6,6 +6,13 @@ import java.text.ParsePosition
 import java.text.SimpleDateFormat
 import java.util.Locale
 
+/*
+ * Draft of a campsite while it is being registered or edited: the raw field values, their validation
+ * for each wizard step, and conversion to a Campsite.
+ *
+ * Outstanding issues: none known.
+ */
+
 /** Keeps the registration draft separate from a saved campsite. */
 data class CampsiteForm(
     val name: String = "",
@@ -46,7 +53,7 @@ data class CampsiteForm(
         )
     }
 
-    // Ignores the order of choices that don't have a display order.
+    /** Ignores the order of choices that don't have a display order. */
     fun hasChangesFrom(original: CampsiteForm): Boolean =
         copy(availableDays = availableDays.sorted(), amenities = amenities.sorted()) !=
             original.copy(availableDays = original.availableDays.sorted(), amenities = original.amenities.sorted())
@@ -105,7 +112,6 @@ data class CampsiteForm(
      *
      * @return The new campsite.
      */
-    // Converts a valid form into a campsite ready to save.
     fun createCampsiteData(): Campsite {
         require((0..3).all { errors(it).isEmpty() }) { "Please correct the required fields." }
         return Campsite(

@@ -13,6 +13,13 @@ import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withTimeout
 
+/*
+ * ViewModel for the reserve flow: loads the winner's campsite choices and makes or declines the
+ * reservation through ReservationService.
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Coordinates winner eligibility, campsite availability loading, and reservation actions.
  *

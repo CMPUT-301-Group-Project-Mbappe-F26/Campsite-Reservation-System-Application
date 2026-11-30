@@ -23,6 +23,12 @@ import com.example.campsitereservationapp.R
 import com.example.campsitereservationapp.ui.theme.PinedrawColors
 import kotlin.math.absoluteValue
 
+/*
+ * Shared image components: landscape illustrations for campsites without photos, and initials avatars.
+ *
+ * Outstanding issues: none known.
+ */
+
 private val scenes = listOf(
     R.drawable.scene_banff_purple_peak,
     R.drawable.scene_red_peak_dock,

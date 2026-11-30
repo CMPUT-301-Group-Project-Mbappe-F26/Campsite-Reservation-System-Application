@@ -13,6 +13,13 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 
+/*
+ * Intent tests for an entrant messaging a campsite owner about a reservation; no real messages are
+ * sent.
+ *
+ * Outstanding issues: none known.
+ */
+
 /** Exercises the entrant flow with local callbacks; no real messages are sent. */
 @RunWith(AndroidJUnit4::class)
 class MessageOwnerIntentTest {

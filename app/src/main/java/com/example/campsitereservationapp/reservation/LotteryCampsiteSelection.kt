@@ -40,6 +40,13 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withTimeoutOrNull
 import java.util.Locale
 
+/*
+ * Lets a lottery winner choose which of the lottery's campsites to reserve before picking dates (US
+ * 01.04.02).
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Presents US 01.04.02's campsite list before dates. Single-campsite lotteries retain
  * their direct calendar flow. Changing campsites recreates the date/rules state so

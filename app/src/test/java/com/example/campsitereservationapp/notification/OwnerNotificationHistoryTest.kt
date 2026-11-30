@@ -4,6 +4,12 @@ import org.junit.Assert.assertEquals
 import org.junit.Test
 import java.util.Date
 
+/*
+ * Unit tests for ordering an owner's sent notifications.
+ *
+ * Outstanding issues: none known.
+ */
+
 class OwnerNotificationHistoryTest {
     @Test
     fun notificationsAreNewestFirst() {

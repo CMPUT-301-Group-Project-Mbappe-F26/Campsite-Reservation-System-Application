@@ -56,6 +56,13 @@ import com.example.campsitereservationapp.ui.theme.PinedrawRadius
 import com.example.campsitereservationapp.ui.theme.PinedrawSpacing
 import kotlinx.coroutines.ensureActive
 
+/*
+ * Lotteries tab: lists open lotteries and lets an entrant join or leave a waiting list (US 01.03.01, US
+ * 01.03.02).
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Shows the available lotteries and lets users view their campsites.
  *

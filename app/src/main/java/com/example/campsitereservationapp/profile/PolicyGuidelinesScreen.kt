@@ -30,6 +30,12 @@ import com.example.campsitereservationapp.ui.components.IconBadge
 import com.example.campsitereservationapp.ui.components.PinedrawScreen
 import com.example.campsitereservationapp.ui.theme.PinedrawColors
 
+/*
+ * Shows the app's policies and community guidelines.
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Stores the title, description, and icon for a policy section.
  */

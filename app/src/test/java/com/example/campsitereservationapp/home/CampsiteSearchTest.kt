@@ -5,6 +5,12 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
+/*
+ * Unit tests for searching campsites by name and location.
+ *
+ * Outstanding issues: none known.
+ */
+
 class CampsiteSearchTest {
 
     private val campsites = listOf(

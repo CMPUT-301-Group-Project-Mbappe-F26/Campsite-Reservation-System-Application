@@ -29,7 +29,13 @@ import com.example.campsitereservationapp.ui.theme.PinedrawRadius
 import kotlinx.coroutines.CancellationException
 import java.text.DateFormat
 
-// Shows the owner message log and filters it by name, campsite or message text.
+/*
+ * Lets an admin read every message campsite owners have sent to entrants, newest first.
+ *
+ * Outstanding issues: none known.
+ */
+
+/** Shows the owner message log and filters it by name, campsite or message text. */
 @Composable
 internal fun AdminMessageLogsScreen(onBack: () -> Unit) {
     val service = remember { MessageService() }

@@ -62,6 +62,14 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.ensureActive
 import com.example.campsitereservationapp.profile.PolicyGuidelinesScreen
 
+/*
+ * Main shell after sign-in: the bottom navigation bar and the navigation between every screen
+ * (Discover, Lotteries, Reservations, Profile, host mode, admin tools and the campsite map).
+ *
+ * Outstanding issues: navigation is handled with state variables rather than the Navigation component,
+ * so the system back button is handled screen by screen.
+ */
+
 /**
  * Shows the main screens and handles navigation between them.
  *

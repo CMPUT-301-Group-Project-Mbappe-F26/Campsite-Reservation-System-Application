@@ -6,6 +6,8 @@ import org.junit.Test
 /*
  * Unit tests for the date conversions the reserve screen's calendar relies on, and for
  * which bookings count toward a lottery's capacity (US 01.04.01).
+ *
+ * Outstanding issues: none known.
  */
 class ReservationDateTest {
 

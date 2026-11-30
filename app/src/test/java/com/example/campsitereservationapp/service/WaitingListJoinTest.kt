@@ -10,6 +10,12 @@ import java.text.SimpleDateFormat
 import java.util.Locale
 import java.util.TimeZone
 
+/*
+ * Unit tests for the rules for joining a lottery waiting list.
+ *
+ * Outstanding issues: none known.
+ */
+
 class WaitingListJoinTest {
     private val lottery = Lottery(
         id = "lottery",

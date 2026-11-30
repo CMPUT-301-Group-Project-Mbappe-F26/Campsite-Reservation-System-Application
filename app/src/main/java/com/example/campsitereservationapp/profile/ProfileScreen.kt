@@ -52,6 +52,13 @@ import com.example.campsitereservationapp.ui.theme.PinedrawDimens
 import com.example.campsitereservationapp.ui.theme.PinedrawRadius
 import com.example.campsitereservationapp.ui.theme.PinedrawSpacing
 
+/*
+ * Profile tab: photo, name, the switch to host mode, account settings and, for admins, the admin
+ * dashboard link.
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Profile tab: photo, name, the switch to Host mode, account settings and, for admins,
  * a link to the Admin Dashboard.

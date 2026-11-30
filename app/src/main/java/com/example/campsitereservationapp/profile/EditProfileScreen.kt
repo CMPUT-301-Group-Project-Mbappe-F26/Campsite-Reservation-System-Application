@@ -33,6 +33,12 @@ import com.example.campsitereservationapp.ui.theme.PinedrawSpacing
 import com.example.campsitereservationapp.model.User
 import com.example.campsitereservationapp.ui.theme.PinedrawColors
 
+/*
+ * Screen where a user edits their name, email, phone number and city.
+ *
+ * Outstanding issues: none known.
+ */
+
 private enum class Field { NAME, EMAIL, PHONE }
 
 /**

@@ -8,6 +8,8 @@ import org.junit.Test
 /*
  * Unit tests for adminCampsiteRows, which builds the campsite list an admin browses
  * (US 03.04.01): name, location and owner for every registered campsite.
+ *
+ * Outstanding issues: none known.
  */
 class AdminCampsiteRowsTest {
 

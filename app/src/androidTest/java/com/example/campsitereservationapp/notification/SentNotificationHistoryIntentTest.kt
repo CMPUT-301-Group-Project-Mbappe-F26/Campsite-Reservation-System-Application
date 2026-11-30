@@ -13,6 +13,12 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import java.util.Date
 
+/*
+ * Intent tests for an owner's sent notification history.
+ *
+ * Outstanding issues: none known.
+ */
+
 @RunWith(AndroidJUnit4::class)
 class SentNotificationHistoryIntentTest {
     @get:Rule

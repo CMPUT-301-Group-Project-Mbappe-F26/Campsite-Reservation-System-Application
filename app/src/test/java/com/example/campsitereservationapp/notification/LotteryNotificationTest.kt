@@ -8,6 +8,12 @@ import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
+/*
+ * Unit tests for working out whether a user won or lost a lottery, and notification settings.
+ *
+ * Outstanding issues: none known.
+ */
+
 class LotteryNotificationTest {
     private val lottery = Lottery(
         id = "draw",

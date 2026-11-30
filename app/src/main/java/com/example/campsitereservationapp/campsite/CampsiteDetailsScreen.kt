@@ -83,6 +83,14 @@ import java.net.HttpURLConnection
 import java.net.URL
 import java.util.Locale
 
+/*
+ * Campsite details screen. Shows photos, amenities, rules, ratings and reviews, and the open lottery.
+ * The owner also gets edit, QR code, lottery, reservations and messaging tools; admins get rating and
+ * review removal.
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Loads a campsite and displays its details, with extra options for its owner.
  * Campsite owners can also generate a QR code to share their campsite.
@@ -100,7 +108,6 @@ import java.util.Locale
  * @param fromDiscover True when an entrant opened the campsite from Discover.
  * @param asAdmin True when an admin opened the campsite from the Admin Dashboard.
  */
-// Loads and shows a campsite, with extra options when the signed-in user owns it.
 @Composable
 fun CampsiteDetailsScreen(
     campsiteId: String,

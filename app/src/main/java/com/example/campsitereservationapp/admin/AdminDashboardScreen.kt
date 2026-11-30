@@ -30,6 +30,13 @@ import com.example.campsitereservationapp.ui.components.StatusChip
 import com.example.campsitereservationapp.ui.theme.PinedrawColors
 import com.example.campsitereservationapp.ui.theme.PinedrawDimens
 
+/*
+ * Admin dashboard: the list of admin tools (campsites, profiles, images, notification logs and message
+ * logs) an admin can open.
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Shows the admin tools the signed-in admin can open.
  *

@@ -22,6 +22,8 @@ import org.junit.runner.RunWith
  * views the active, past and cancelled reservations at their campsite, and rejects one.
  * The list is given sample bookings and a stand-in reject action, so no Firebase data is
  * needed.
+ *
+ * Outstanding issues: none known.
  */
 @RunWith(AndroidJUnit4::class)
 class CampsiteReservationsIntentTest {

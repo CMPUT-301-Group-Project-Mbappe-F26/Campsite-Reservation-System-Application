@@ -28,6 +28,13 @@ import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope
 
+/*
+ * Service class for reservations in Firestore: reserve, decline, cancel and reject, and load an
+ * entrant's or a campsite's reservations.
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Handles an entrant's reservations and lottery wins in Firestore (US 01.04.01,
  * US 01.04.03, US 01.06.01, US 01.06.02, US 01.07.01), and lets an owner load and reject

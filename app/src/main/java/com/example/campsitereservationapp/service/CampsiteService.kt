@@ -13,24 +13,29 @@ import com.example.campsitereservationapp.model.User
 import com.example.campsitereservationapp.model.participatingOwnerIds
 import java.util.UUID
 
+/*
+ * Service class for campsites in Firestore and Firebase Storage: register, edit, list, listen for
+ * changes and remove.
+ *
+ * Outstanding issues: removing a campsite leaves its photos in Firebase Storage and does not cancel
+ * reservations already booked there.
+ */
+
 /**
  * Handles campsite data using Firebase.
  *
  * Provides functions for creating campsites, retrieving campsite
  * information, listening for updates, and checking open lotteries.
  * Admins can also load every campsite and remove one.
- *
- * Outstanding issues: removing a campsite leaves its photos in Firebase Storage and does
- * not cancel reservations already booked there.
  */
 class CampsiteService {
     private val db = FirebaseFirestore.getInstance()
     private val auth = FirebaseAuth.getInstance()
 
-    // Generates a campsite ID without saving a document.
+    /** Generates a campsite ID without saving a document. */
     fun newCampsiteId(): String = db.collection("campsites").document().id
 
-    // Uploads the photos and saves the campsite with its owner ID.
+    /** Uploads the photos and saves the campsite with its owner ID. */
     suspend fun addCampsite(
         campsite: Campsite,
         photos: List<Uri> = emptyList(),
@@ -56,7 +61,7 @@ class CampsiteService {
         return doc.id
     }
 
-    // Fetches campsites belonging to the signed-in user.
+    /** Fetches campsites belonging to the signed-in user. */
     suspend fun getMyCampsites(): List<Campsite> {
         val uid = auth.currentUser?.uid ?: throw Exception("Not signed in")
         val result = db.collection("campsites")
@@ -81,7 +86,7 @@ class CampsiteService {
         }
     }
 
-    // Listens to changes in the published campsites
+    /** Listens to changes in the published campsites */
     fun listenToPublishedCampsites(
         onUpdate: (List<Campsite>) -> Unit,
         onError: () -> Unit
@@ -104,7 +109,7 @@ class CampsiteService {
             }
     }
 
-    // Fetches one campsite using its Firestore document ID.
+    /** Fetches one campsite using its Firestore document ID. */
     suspend fun getCampsite(id: String): Campsite? {
         val doc = db.collection("campsites")
             .document(id)
@@ -112,7 +117,7 @@ class CampsiteService {
         return doc.toObject(Campsite::class.java)?.copy(id = doc.id)
     }
 
-    // Updates the owner's listing and keeps its ID, rating and publication status.
+    /** Updates the owner's listing and keeps its ID, rating and publication status. */
     suspend fun updateCampsite(id: String, original: CampsiteForm, form: CampsiteForm): Campsite {
         val uid = auth.currentUser?.uid ?: error("Not signed in")
         val doc = db.collection("campsites").document(id)
@@ -167,7 +172,7 @@ class CampsiteService {
         }.await()
     }
 
-    // Saves the rules and policy entrants see for a campsite. Firestore rules limit this to its owner.
+    /** Saves the rules and policy entrants see for a campsite. Firestore rules limit this to its owner. */
     suspend fun updateCampsitePolicy(id: String, rules: String) {
         if (auth.currentUser == null) throw Exception("Not signed in")
         db.collection("campsites").document(id).update("rules", rules.trim()).await()
@@ -209,7 +214,7 @@ class CampsiteService {
         deleteCampsite(campsiteId, uid, asAdmin = true)
     }
 
-    // Removes a listing from the owner's edit screen.
+    /** Removes a listing from the owner's edit screen. */
     suspend fun deleteOwnedCampsite(campsiteId: String) {
         val uid = auth.currentUser?.uid ?: error("Not signed in")
         deleteCampsite(campsiteId, uid, asAdmin = false)

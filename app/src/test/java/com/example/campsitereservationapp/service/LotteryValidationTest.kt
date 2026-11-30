@@ -5,6 +5,12 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertThrows
 import org.junit.Test
 
+/*
+ * Unit tests for validating a lottery's dates and number of winners.
+ *
+ * Outstanding issues: none known.
+ */
+
 class LotteryValidationTest {
     private val valid = Lottery(
         id = "lottery", ownerId = "owner", campsiteId = "campsite", numberOfWinners = 5,

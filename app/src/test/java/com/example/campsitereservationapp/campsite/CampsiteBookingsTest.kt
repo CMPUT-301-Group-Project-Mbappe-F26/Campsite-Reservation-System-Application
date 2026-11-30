@@ -11,6 +11,8 @@ import org.junit.Test
 /*
  * Unit tests for how an owner's campsite reservations are split into active (US 02.07.01),
  * past (US 02.07.02) and cancelled (US 02.07.03), and named by entrant.
+ *
+ * Outstanding issues: none known.
  */
 class CampsiteBookingsTest {
     private val today = "2027-07-10"

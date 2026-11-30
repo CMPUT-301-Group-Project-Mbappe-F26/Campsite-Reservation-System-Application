@@ -17,6 +17,21 @@ import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.tasks.await
 import java.util.UUID
 
+/*
+ * Service class for reservation messages in Firestore: send, listen for new messages, and load the
+ * admin message log.
+ *
+ * Outstanding issues: none known.
+ */
+
+/**
+ * One message in a reservation conversation.
+ *
+ * @property id Firestore document ID of the message.
+ * @property senderId ID of the entrant or owner who sent it.
+ * @property text The message text.
+ * @property sentAt Server time the message was saved, or null while it is still being written.
+ */
 internal data class ReservationMessage(
     val id: String,
     val senderId: String,
@@ -24,6 +39,16 @@ internal data class ReservationMessage(
     val sentAt: Timestamp?
 )
 
+/**
+ * A message sent by a campsite owner, as shown in the admin message log.
+ *
+ * @property id Firestore document ID of the message.
+ * @property owner Name of the owner who sent it.
+ * @property entrant Name of the entrant it was sent to.
+ * @property campsite Name of the campsite the reservation is for.
+ * @property text The message text.
+ * @property sentAt Server time the message was saved.
+ */
 internal data class OwnerMessageLog(
     val id: String,
     val owner: String,
@@ -33,11 +58,12 @@ internal data class OwnerMessageLog(
     val sentAt: Timestamp
 )
 
+/** Sends and loads reservation messages in Firestore. */
 internal class MessageService(
     private val db: FirebaseFirestore = FirebaseFirestore.getInstance(),
     private val auth: FirebaseAuth = FirebaseAuth.getInstance()
 ) {
-    // Loads owner messages across reservations and resolves the guest and owner names.
+    /** Loads owner messages across reservations and resolves the guest and owner names. */
     suspend fun getOwnerMessageLogs(): List<OwnerMessageLog> {
         val messages = db.collectionGroup("messages").get(Source.SERVER).await().documents
         val byReservation = messages.mapNotNull { message ->
@@ -69,13 +95,13 @@ internal class MessageService(
         }
     }
 
-    // Loads reservations for one owned campsite, including previous stays.
+    /** Loads reservations for one owned campsite, including previous stays. */
     suspend fun getCampsiteReservations(campsiteId: String): List<Reservation> =
         db.collection("reservations").whereEqualTo("campsiteId", campsiteId).get(Source.SERVER).await()
             .documents.mapNotNull { it.toObject(Reservation::class.java)?.copy(id = it.id) }
             .sortedByDescending { it.checkInDate }
 
-    // Receives new messages as they arrive and stops listening when the chat closes.
+    /** Receives new messages as they arrive and stops listening when the chat closes. */
     fun observeMessages(reservationId: String) = callbackFlow {
         val listener = messages(reservationId).orderBy("sentAt")
             .addSnapshotListener(MetadataChanges.INCLUDE) { snapshot, error ->
@@ -92,7 +118,7 @@ internal class MessageService(
         awaitClose { listener.remove() }
     }
 
-    // Saves a message with the signed-in sender and the server's time.
+    /** Saves a message with the signed-in sender and the server's time. */
     suspend fun sendMessage(reservationId: String, draft: String, messageId: String = UUID.randomUUID().toString()) {
         val sender = checkNotNull(auth.currentUser).uid
         val text = draft.trim()
@@ -126,7 +152,7 @@ internal class MessageService(
         }.await()
     }
 
-    // Rechecks participation when a booking changes, including cancellation while chatting.
+    /** Rechecks participation when a booking changes, including cancellation while chatting. */
     fun observeConversation(reservationId: String) = callbackFlow<Reservation> {
         require(reservationId.isNotBlank() && '/' !in reservationId)
         val listener = db.collection("reservations").document(reservationId)

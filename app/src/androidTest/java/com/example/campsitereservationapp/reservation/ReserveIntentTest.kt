@@ -23,6 +23,8 @@ import org.junit.runner.RunWith
  * Intent tests for US 01.04.01 (pick available dates and reserve), US 01.04.03 (decline a
  * spot) and US 02.11.01 (agree to the campsite rules before reserving). Reserve and decline
  * are replaced with stand-ins, so no Firebase data is needed.
+ *
+ * Outstanding issues: none known.
  */
 @RunWith(AndroidJUnit4::class)
 class ReserveIntentTest {

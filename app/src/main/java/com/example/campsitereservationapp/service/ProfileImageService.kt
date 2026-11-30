@@ -13,6 +13,12 @@ import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
 import java.util.UUID
 
+/*
+ * Service class that uploads a profile photo to Firebase Storage and saves its link on the profile.
+ *
+ * Outstanding issues: none known.
+ */
+
 internal const val MAX_PROFILE_IMAGE_BYTES = 5 * 1024 * 1024
 
 /** Saves profile images without overwriting other profile fields or the previous image on failure. */

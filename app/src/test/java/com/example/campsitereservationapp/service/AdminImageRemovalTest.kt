@@ -5,6 +5,8 @@ import org.junit.Test
 
 /*
  * Unit tests for the pure parts of admin image removal (US 03.03.01).
+ *
+ * Outstanding issues: none known.
  */
 class AdminImageRemovalTest {
 

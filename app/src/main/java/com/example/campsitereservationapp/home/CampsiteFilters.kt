@@ -6,6 +6,12 @@ import java.util.Calendar
 import java.util.Locale
 import java.util.TimeZone
 
+/*
+ * The filters an entrant can apply on Discover and the rules that decide which campsites match them.
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Stores filters selected by user.
  */

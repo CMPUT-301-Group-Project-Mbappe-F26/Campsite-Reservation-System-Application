@@ -33,6 +33,12 @@ import com.example.campsitereservationapp.ui.theme.PinedrawColors
 import com.example.campsitereservationapp.ui.theme.PinedrawRadius
 import com.example.campsitereservationapp.ui.theme.PinedrawSpacing
 
+/*
+ * Shared status components: chips, loading, empty and error states, inline messages and dialogs.
+ *
+ * Outstanding issues: none known.
+ */
+
 /**
  * Small pill badge, e.g. "Lottery open" or "Rejected".
  *

@@ -5,6 +5,12 @@ import org.junit.Assert.assertThrows
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
+/*
+ * Unit tests for Lottery.draw: winner counts, duplicates and edge cases.
+ *
+ * Outstanding issues: none known.
+ */
+
 class LotteryDrawTest {
     private val entrants = listOf("alice", "bob", "charlie", "dana", "eli")
     private val lottery = Lottery(registered = entrants)

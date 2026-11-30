@@ -16,6 +16,13 @@ import com.journeyapps.barcodescanner.ScanContract
 import com.journeyapps.barcodescanner.ScanOptions
 import kotlinx.coroutines.launch
 
+/*
+ * Opens the camera to scan a campsite QR code and, if the campsite exists and is published, opens it
+ * (US 01.02.01).
+ *
+ * Outstanding issues: none known.
+ */
+
 private fun scanOptions() = ScanOptions().apply {
     setDesiredBarcodeFormats(ScanOptions.QR_CODE)
     setPrompt("Scan a campsite QR code")

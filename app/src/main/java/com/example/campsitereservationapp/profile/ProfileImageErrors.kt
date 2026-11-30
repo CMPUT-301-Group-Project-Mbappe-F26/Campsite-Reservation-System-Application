@@ -3,6 +3,12 @@ package com.example.campsitereservationapp.profile
 import com.google.firebase.firestore.FirebaseFirestoreException
 import com.google.firebase.storage.StorageException
 
+/*
+ * Turns profile photo upload failures into messages that tell the user what to do next.
+ *
+ * Outstanding issues: none known.
+ */
+
 /** Converts save failures into a useful next action without displaying server details. */
 internal fun profileImageErrorMessage(exception: Exception): String = when (exception) {
     is StorageException -> profileImageStorageErrorMessage(exception.errorCode, exception.httpResultCode)

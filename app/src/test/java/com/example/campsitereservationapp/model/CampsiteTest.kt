@@ -4,6 +4,12 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
+/*
+ * Unit tests for Campsite ownership checks.
+ *
+ * Outstanding issues: none known.
+ */
+
 class CampsiteTest {
     private val campsite = Campsite(ownerId = "owner")
 
