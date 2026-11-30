@@ -20,6 +20,9 @@ import com.example.campsitereservationapp.model.formatReservationDate
 import com.google.firebase.firestore.FirebaseFirestore
 import com.google.firebase.firestore.ListenerRegistration
 
+/**
+ * Represents whether a user won or lost a lottery.
+ */
 enum class LotteryResult { WON, LOST }  // Results of a lottery for a user
 
 /**

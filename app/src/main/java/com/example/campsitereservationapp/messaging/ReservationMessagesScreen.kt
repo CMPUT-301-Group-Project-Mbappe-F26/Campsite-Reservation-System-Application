@@ -47,6 +47,10 @@ import java.util.UUID
 import java.text.DateFormat
 
 // Shows the guests who booked this campsite and opens the selected reservation's chat.
+/**
+ * Displays reservation conversations for campsite owners.
+ * Allows owners to view and send messages related to their reservations.
+ */
 @Composable
 internal fun CampsiteMessagesScreen(campsiteId: String, onBack: () -> Unit, onOpenChat: (String) -> Unit) {
     val service = remember { MessageService() }

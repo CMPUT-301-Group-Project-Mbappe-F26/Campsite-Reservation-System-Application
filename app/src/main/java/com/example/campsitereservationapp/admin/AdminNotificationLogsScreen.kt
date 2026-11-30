@@ -41,6 +41,10 @@ import java.text.SimpleDateFormat
 import java.util.Locale
 
 // Notification audit screen for issue #58. It follows the notification log wiki mockup.
+/**
+ * Displays notification logs for administrators.
+ * Allows users to search and filter the recorded notifications.
+ */
 @Composable
 internal fun AdminNotificationLogsScreen(
     onBack: () -> Unit,

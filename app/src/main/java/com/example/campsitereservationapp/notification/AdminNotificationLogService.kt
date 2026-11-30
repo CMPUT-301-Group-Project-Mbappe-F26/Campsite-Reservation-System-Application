@@ -6,8 +6,14 @@ import com.google.firebase.firestore.Source
 import kotlinx.coroutines.tasks.await
 import java.util.Date
 
+/**
+ * Identifies whether a notification was sent by the system or a campsite owner.
+ */
 internal enum class NotificationLogType { SYSTEM, OWNER }
 
+/**
+ * Stores notification information displayed in the administrator log.
+ */
 internal data class AdminNotificationLog(
     val id: String,
     val type: NotificationLogType,
@@ -19,9 +25,15 @@ internal data class AdminNotificationLog(
     val sentAt: Date?
 )
 
+/**
+ * Sorts notification logs from newest to oldest.
+ */
 internal fun newestNotificationLogsFirst(logs: List<AdminNotificationLog>): List<AdminNotificationLog> =
     logs.sortedByDescending { it.sentAt?.time ?: Long.MIN_VALUE }
 
+/**
+ * Filters notification logs by search text and notification type.
+ */
 internal fun filterNotificationLogs(
     logs: List<AdminNotificationLog>,
     search: String,
@@ -36,9 +48,15 @@ internal fun filterNotificationLogs(
     }
 }
 
+/**
+ * Retrieves notification records from Firestore for administrators.
+ */
 internal class AdminNotificationLogService(
     private val db: FirebaseFirestore = FirebaseFirestore.getInstance()
 ) {
+    /**
+     * Retrieves the notification logs stored in Firestore.
+     */
     suspend fun getLogs(): List<AdminNotificationLog> {
         val documents = db.collection("notifications").get(Source.SERVER).await().documents
         val senderIds = documents.mapNotNull { it.getString("senderId") }

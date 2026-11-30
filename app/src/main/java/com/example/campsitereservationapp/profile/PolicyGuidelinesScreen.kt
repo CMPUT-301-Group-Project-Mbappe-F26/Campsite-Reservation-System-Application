@@ -30,8 +30,15 @@ import com.example.campsitereservationapp.ui.components.IconBadge
 import com.example.campsitereservationapp.ui.components.PinedrawScreen
 import com.example.campsitereservationapp.ui.theme.PinedrawColors
 
+/**
+ * Stores the title, description, and icon for a policy section.
+ */
 private data class PolicyItem(val icon: ImageVector, val title: String, val description: String)
 
+/**
+ * Contains the default campsite illustrations and avatar components
+ * used throughout the application.
+ */
 private val policies = listOf(
     PolicyItem(Icons.Rounded.Info, "Campsite Information", "Before booking, make sure to check the campsite's location, available dates, number of guests allowed, and any rules the owner has added. Different campsites can have different requirements. You can search for campsites and use filters to narrow down the results. If a campsite doesn't match your filters, it won't show up."),
     PolicyItem(Icons.Rounded.EventAvailable, "Campsite Availability", "Only available dates can be booked. If someone has already reserved certain dates, you won't be able to choose those same dates. Availability can also change when someone makes or cancels a reservation. Just because dates were available earlier doesn't mean they'll still be available later."),
